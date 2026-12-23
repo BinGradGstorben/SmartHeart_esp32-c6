@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "url": "https://bingradgstorben.github.io/SmartHeart_esp32-c6/firmware/SHIRO_Firmware_1.0.2.bin",
-  "sha256": "5efd1aa6df28756ca546e464aa6038793806993938bcc36f9bd4bd4a5ef3727d",
+  "version": "1.0.3",
+  "url": "https://bingradgstorben.github.io/SmartHeart_esp32-c6/firmware/SHIRO_Firmware.ino.bin",
+  "sha256": "d941d86d60d25f5d8675e8e9cdabb4fcd06afdbab3608da759b3537bf5000c66",
   "text": "Hello from GitHub Pages (max 300 chars)."
 }
